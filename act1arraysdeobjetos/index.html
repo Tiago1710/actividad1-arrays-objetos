@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liquidación de Sueldos</title>
+<link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+
+<h1>Liquidacion de Sueldos</h1>
+
+<form id="formEmpleado">
+    <input type="text" id="nombre" placeholder="Nombre y Apellido" required>
+
+    <select id="categoria" required>
+        <option value="">Seleccione Categoria</option>
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+    </select>
+
+    <input type="number" id="antiguedad" placeholder="Antigüedad" required>
+
+    <button type="submit">Agregar Empleado</button>
+</form>
+
+<div class="botones">
+    <button onclick="mostrarTodos()">Mostrar Todos</button>
+    <button onclick="mostrarCategoriaA()">Categoria A</button>
+    <button onclick="mostrarCategoriaC()">Netos Categoria C</button>
+    <button onclick="cantidadPorCategoria()">Cantidad por Categoria</button>
+    <button onclick="netosMayores1200()">Netos > 1200</button>
+    <button onclick="antiguedadMayor6()">Antigüedad > 6</button>
+</div>
+
+<div class="buscar">
+    <input type="text" id="buscarNombre" placeholder="Buscar empleado">
+    <button onclick="buscarEmpleado()">Buscar</button>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Empleado</th>
+            <th>Categoria</th>
+            <th>Antigüedad</th>
+            <th>Bruto</th>
+            <th>Jubilacion</th>
+            <th>Sindicato</th>
+            <th>Obra Social</th>
+            <th>Premio</th>
+            <th>Neto</th>
+        </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+</table>
+
+<div id="resultado"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
